@@ -47,11 +47,11 @@ def filString(word):
         The string.
     """
 
-    return word.view("a8")
+    return word.view("S8")
 
 
 def filStrippedString(word):
-    return filString(word).tostring().decode("utf-8").strip()
+    return filString(word).tobytes().decode("utf-8").strip()
 
 
 def filDouble(word):
